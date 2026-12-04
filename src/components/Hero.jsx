@@ -4,9 +4,9 @@ export function Hero() {
       <div className="py-16 sm:px-2 lg:relative lg:px-0">
         <div className="mx-auto max-w-2xl items-center px-4 lg:max-w-8xl lg:px-8 xl:gap-x-16 xl:px-12">
           <div className="relative z-10 md:text-center lg:text-left">
-            <h1 className="inline font-display text-5xl font-extrabold tracking-tight text-zinc-200">
+            <p className="inline font-display text-5xl font-extrabold tracking-tight text-zinc-200">
               Become the best MouseHunter.
-            </h1>
+            </p>
             <p className="mt-3 text-2xl tracking-tight text-slate-200 opacity-75">
               Learn from the experts and start your journey off right.
             </p>
