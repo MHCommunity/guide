@@ -30,3 +30,7 @@ yarn-error.log*
 
 # vercel
 .vercel
+
+# generated at build time by scripts/generate-seo-files.mjs
+/public/sitemap.xml
+/public/robots.txt

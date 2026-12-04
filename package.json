@@ -4,15 +4,17 @@
   "private": true,
   "scripts": {
     "dev": "next dev",
+    "prebuild": "node scripts/generate-seo-files.mjs",
     "build": "next build",
-    "export": "next build",
+    "export": "npm run prebuild && next build",
     "start": "next start",
     "check": "npm run lint && npm run lint:md && npm run format:check",
     "format": "oxfmt .",
     "format:check": "oxfmt --check .",
     "lint": "oxlint --deny-warnings .",
     "lint:fix": "oxlint --fix .",
-    "lint:md": "markdownlint-cli2"
+    "lint:md": "markdownlint-cli2",
+    "seo": "node scripts/generate-seo-files.mjs"
   },
   "browserslist": "defaults, not ie <= 11",
   "dependencies": {

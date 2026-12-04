@@ -3,6 +3,17 @@ import '@/styles/global.css';
 import { slugifyWithCounter } from '@/lib/slugify.mjs';
 import 'focus-visible';
 import Head from 'next/head';
+import { useRouter } from 'next/router';
+
+import {
+  absoluteUrl,
+  DEFAULT_DESCRIPTION,
+  DEFAULT_IMAGE,
+  isErrorRoute,
+  isIndexable,
+  SITE_NAME,
+  SITE_URL,
+} from '@/lib/seo.mjs';
 
 function getNodeText(node) {
   let text = '';
@@ -44,35 +55,98 @@ function collectHeadings(nodes, slugify = slugifyWithCounter()) {
   return sections;
 }
 
+function buildStructuredData({ path, title, pageTitle, description, image }) {
+  let url = absoluteUrl(path);
+  let website = {
+    '@type': 'WebSite',
+    '@id': `${SITE_URL}/#website`,
+    url: `${SITE_URL}/`,
+    name: SITE_NAME,
+    inLanguage: 'en',
+  };
+
+  if (path === '/') {
+    return { '@context': 'https://schema.org', ...website, description };
+  }
+
+  // No middle crumb for the nav section: sections have no landing page of their own.
+  let breadcrumbs = [
+    { name: 'Home', url: `${SITE_URL}/` },
+    { name: title, url },
+  ];
+
+  return {
+    '@context': 'https://schema.org',
+    '@graph': [
+      website,
+      {
+        '@type': 'Article',
+        '@id': `${url}#article`,
+        url,
+        headline: pageTitle,
+        description,
+        image,
+        inLanguage: 'en',
+        isPartOf: { '@id': `${SITE_URL}/#website` },
+        mainEntityOfPage: url,
+        about: { '@type': 'VideoGame', name: 'MouseHunt', url: 'https://www.mousehuntgame.com/' },
+        author: { '@type': 'Organization', name: 'MouseHunt Community', url: 'https://github.com/MHCommunity' },
+      },
+      {
+        '@type': 'BreadcrumbList',
+        itemListElement: breadcrumbs.map((crumb, index) => ({
+          '@type': 'ListItem',
+          position: index + 1,
+          name: crumb.name,
+          item: crumb.url,
+        })),
+      },
+    ],
+  };
+}
+
 export default function App({ Component, pageProps }) {
-  let title = pageProps.markdoc?.frontmatter.title;
-  let pageTitle =
-    pageProps.markdoc?.frontmatter.pageTitle || `${pageProps.markdoc?.frontmatter.title} - MouseHunt Essentials Guide`;
-  let description = pageProps.markdoc?.frontmatter.description;
+  let router = useRouter();
+  let frontmatter = pageProps.markdoc?.frontmatter ?? {};
+  let path = router.pathname;
+  let title = frontmatter.title;
+  let pageTitle = frontmatter.pageTitle || (title ? `${title} - ${SITE_NAME}` : SITE_NAME);
+  let description = frontmatter.description || DEFAULT_DESCRIPTION;
   let tableOfContents = pageProps.markdoc?.content ? collectHeadings(pageProps.markdoc.content) : [];
-  let image = pageProps.markdoc?.frontmatter.image
-    ? `https://guide-preview.mouse.rip${pageProps.markdoc?.frontmatter.image}`
-    : 'https://guide-preview.mouse.rip/images/social.png';
+  let image = absoluteUrl(frontmatter.socialImage || DEFAULT_IMAGE);
+  let canonical = absoluteUrl(path);
+  let indexable = isIndexable(path, frontmatter);
+  let errorPage = isErrorRoute(path);
+  let structuredData = indexable && title ? buildStructuredData({ path, title, pageTitle, description, image }) : null;
 
   return (
     <>
       <Head>
         <title>{pageTitle}</title>
+        <meta name="description" content={description} />
+        <meta name="robots" content={indexable ? 'index, follow, max-image-preview:large' : 'noindex, follow'} />
+        {!errorPage && <link rel="canonical" href={canonical} />}
 
-        {description && <meta name="description" content={description} />}
-
-        {/** Open Graph tags */}
+        <meta property="og:site_name" content={SITE_NAME} />
         <meta property="og:locale" content="en_US" />
-        <meta property="og:type" content="website" />
+        <meta property="og:type" content={path === '/' ? 'website' : 'article'} />
+        {!errorPage && <meta property="og:url" content={canonical} />}
         <meta property="og:title" content={pageTitle} />
-        {description && <meta property="og:description" content={description} />}
-        {image && <meta property="og:image" content={image} />}
+        <meta property="og:description" content={description} />
+        <meta property="og:image" content={image} />
+        <meta property="og:image:alt" content={title || SITE_NAME} />
 
-        {/** Twitter Card tags */}
-        {image && <meta name="twitter:card" content="summary" />}
-        <meta name="twitter:title" content={title} />
-        {description && <meta name="twitter:description" content={description} />}
-        {image && <meta name="twitter:image" content={image} />}
+        <meta name="twitter:card" content="summary_large_image" />
+        <meta name="twitter:title" content={pageTitle} />
+        <meta name="twitter:description" content={description} />
+        <meta name="twitter:image" content={image} />
+
+        {structuredData && (
+          <script
+            type="application/ld+json"
+            dangerouslySetInnerHTML={{ __html: JSON.stringify(structuredData).replace(/</g, '\\u003c') }}
+          />
+        )}
       </Head>
       <Layout title={title} tableOfContents={tableOfContents}>
         <Component {...pageProps} />
