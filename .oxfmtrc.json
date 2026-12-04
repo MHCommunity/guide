@@ -1,0 +1,8 @@
+{
+  "$schema": "./node_modules/oxfmt/configuration_schema.json",
+  "printWidth": 120,
+  "singleQuote": true,
+  "sortPackageJson": false,
+  "sortTailwindcss": {},
+  "ignorePatterns": [".next/**", "out/**", "public/**", "next-env.d.ts", "package-lock.json", "**/*.md"]
+}

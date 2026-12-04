@@ -1,0 +1,10 @@
+{
+  // Root docs only: the guide pages under src/pages use Markdoc tags that markdownlint can't parse.
+  "globs": ["*.md"],
+  "ignores": ["LICENSE.md", "node_modules"],
+  "config": {
+    "default": true,
+    "MD013": false,
+    "MD033": false,
+  },
+}

@@ -1,9 +1,9 @@
-import Highlight, { defaultProps } from 'prism-react-renderer'
-import { Fragment } from 'react'
+import { Highlight } from 'prism-react-renderer';
+import { Fragment } from 'react';
 
 export function Fence({ children, language }) {
   return (
-    <Highlight {...defaultProps} code={children.trimEnd()} language={language} theme={undefined}>
+    <Highlight code={children.trimEnd()} language={language} theme={{ plain: {}, styles: [] }}>
       {({ className, style, tokens, getTokenProps }) => (
         <pre className={className} style={style}>
           <code>
@@ -21,5 +21,5 @@ export function Fence({ children, language }) {
         </pre>
       )}
     </Highlight>
-  )
+  );
 }
