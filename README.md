@@ -15,6 +15,32 @@ For issues or questions regarding specific sections, you can contact:
 - You? (if you want to help out)
 - [CONTRIBUTING.md](CONTRIBUTING.md) for more information.
 
+## Development
+
+Requires Node.js 22 or newer.
+
+```shell
+npm install
+npm run dev      # http://localhost:3000
+npm run build    # also writes public/sitemap.xml and public/robots.txt
+npm run export   # static build into out/
+npm run check    # what CI runs: oxlint, markdownlint, oxfmt --check, asset/link checker
+npm run format   # format with oxfmt
+```
+
+Set `NEXT_PUBLIC_SITE_URL` (see `.env.example`) if the site is served from somewhere other than `https://guide.mouse.rip`.
+
+### Linking to mouse.rip
+
+Mice, items and locations in the rank guides link to their pages on [mouse.rip](https://mouse.rip). After adding or editing a page, run:
+
+```shell
+npm run links -- --dry-run   # show what would be linked
+npm run links                # add the links
+```
+
+It links the first mention of each mouse, item or location on a page and leaves existing links alone, so it's safe to re-run. Location cards (`{% location %}`) link to mouse.rip automatically.
+
 ## Acknowledgements
 
 Special thanks to all who have helped; contributors, Discord community members, everyone else.
