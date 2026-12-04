@@ -26,10 +26,10 @@ export function WeaponStats({ powerType, power, powerBonus, luck, attraction = f
       {powerBonus && <Stat title="Power Bonus" value={powerBonus} icon="/images/stats/power.png" />}
       {luck && <Stat title="Luck" value={luck} icon="/images/stats/luck.png" />}
       {attraction && <Stat title="Attraction Bonus" value={attraction} icon="/images/stats/attraction.png" />}
-      {cheese && <Stat title="Cheese Effect" value={cheese} icon="/images/stats/cheese.png" />}
+      {cheese && <Stat title="Cheese Effect" value={cheese} icon="/images/stats/cheese-effect.png" />}
       {title && (
         <div className="overflow-hidden rounded-lg bg-white px-4 py-5 shadow sm:p-6">
-          <dt className="truncate text-sm font-medium text-gray-500">Title to Eqiup</dt>
+          <dt className="truncate text-sm font-medium text-gray-500">Title to Equip</dt>
           <dd className="mt-1 flex items-center text-xl font-semibold tracking-tight text-gray-900">
             <Image src={`/images/shields/${normalizeIcon(title)}.png`} alt="Title" width={32} height={32} />
             <div className="ml-3">{title}</div>
