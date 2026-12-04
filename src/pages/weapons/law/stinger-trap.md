@@ -5,7 +5,7 @@ skipToc: true
 
 {% weapon
  name="S.T.I.N.G.E.R. Trap"
- src="/images/weapons/s.t.i.n.g.e.r.-trap.png"
+ src="/images/weapons/stinger-trap.png"
  description="The Surprise Transport Incarceration Nuisance Grabber Enhanced Retrofit takes the art of criminal capture to the next level. The increased power allows it to actively seek out suspects rather than simply waiting for them to turn up of their own volition. The bright lights make the fake gold and gems sparkle and glisten irresistibly which can fool even the more discerning criminals, making this model a far more thorough and efficient convict catcher. The slogan for this model is 'Clean up the skies!' which is generally considered to be a bit ironic given the excessive extra pollution that it produces over its predecessor."
 /%}
 
@@ -38,7 +38,7 @@ The S.T.I.N.G.E.R. Trap can be bought from the Trapsmith in the *location* for .
 
 The true Banditry Technology: steal the thieving mice!
 
-<img src="/assets/images/weapons/stinger.png" alt="mobile hell jail" width="600">
+<img src="/images/weapons/stinger-trap.png" alt="mobile hell jail" width="600">
 
 |                        |                 |                     |                                                                                                                                                              |
 | ---------------------- | --------------- | ------------------- | ------------------------------------------------------------------------------------------------------------------------------------------------------------ |

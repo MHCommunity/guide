@@ -5,7 +5,7 @@ skipToc: true
 
 {% weapon
  name="Mouse Mary O'Nette"
- src="/images/weapons/mouse-mary-o'nette.png"
+ src="/images/weapons/mouse-mary-o-nette.png"
  description="A clever decoy to attract an unsuspecting mouse under a looming steel cage."
 /%}
 

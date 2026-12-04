@@ -16,7 +16,7 @@ skipToc: true
  attraction="10%"
  cheeseEffect="Stale"
  powerType="Physical"
- title="Journeyman"
+ title="Journeyman / Journeywoman"
 /%}
 
 ## Acquiring Mouse DeathBot

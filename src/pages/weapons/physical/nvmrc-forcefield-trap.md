@@ -15,7 +15,7 @@ skipToc: true
  luck="12"
  attraction="10%"
  powerType="Physical"
- title="Journeyman"
+ title="Journeyman / Journeywoman"
 /%}
 
 ## Acquiring NVMRC Forcefield Trap

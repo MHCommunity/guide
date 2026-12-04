@@ -11,7 +11,7 @@ Time to melt some crystalized silver
 
 ## Steam Laster Mk I
 
-<img src="/assets/images/weapons/slmk.png" alt="water gun plus boiler equals profit" width="600">
+<img src="/images/weapons/steam-laser-mk-i.png" alt="water gun plus boiler equals profit" width="600">
 
 |                        |           |                     |                                                                     |
 | ---------------------- | --------- | ------------------- | ------------------------------------------------------------------- |
@@ -28,7 +28,7 @@ These 3 materials can all be looted from hunting in the Slushy Shoreline while u
 
 ## Steam Laster Mk II
 
-<img src="/assets/images/weapons/slmk2.png" alt="water cannon plus boiler equals angry dragon" width="600">
+<img src="/images/weapons/steam-laser-mk-ii.png" alt="water cannon plus boiler equals angry dragon" width="600">
 
 |                        |           |                     |                                                                                                                                         |
 | ---------------------- | --------- | ------------------- | --------------------------------------------------------------------------------------------------------------------------------------- |
@@ -49,7 +49,7 @@ The Steam Laser Mk. II can be purchased from the Trapsmith in the Slushy Shoreli
 
 ## Steam Laster Mk II
 
-<img src="/assets/images/weapons/slmk3.png" alt="here were angry dragon" width="600">
+<img src="/images/weapons/steam-laser-mk-iii.png" alt="here were angry dragon" width="600">
 
 |                        |           |                     |                                              |
 | ---------------------- | --------- | ------------------- | -------------------------------------------- |
@@ -78,4 +78,4 @@ The Oasis Water Node Trap could be considered a similar late-alternative, but is
 
 ### Upgrades
 
-After getting the Steam Lasers, the next stop is the [Queso Fount Trap](/weapons/hydro/qft). Alternatively, this one could be skipped, making the next stop the [Chrome School of Sharks](/weapons/hydro/csos).
+After getting the Steam Lasers, the next stop is the [Queso Fount Trap](https://mouse.rip/items/geyser-hydro-weapon). Alternatively, this one could be skipped, making the next stop the [Chrome School of Sharks](https://mouse.rip/items/chrome-school-of-sharks-weapon).

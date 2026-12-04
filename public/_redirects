@@ -1,0 +1,4 @@
+# Cloudflare Pages redirects (copied into out/ by `npm run export`).
+
+# Renamed from steam-laser-mk.-ii-broken.md.
+/weapons/hydro/steam-laser-mk.-ii-broken /weapons/hydro/steam-laser-mk-ii-broken 301

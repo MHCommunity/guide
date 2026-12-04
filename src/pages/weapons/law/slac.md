@@ -35,4 +35,4 @@ Law has a second theoretical entry point in the Judge Droid Trap, which is provi
 
 ## Upgrades
 
-After the S.L.A.C., the next go-to Law weapon is the [Meteor Prison Core Trap](/weapons/law/mpct) in Fort Rox. Unfortunately, this weapon (and its direct upgrade) is fully locked behind either maps or the Marketplace, which leads to the introduction of a stopgap Law weapon until the next step in the upgrade path: the [Judge Droid Trap](/weapons/law/jdt).
+After the S.L.A.C., the next go-to Law weapon is the [Meteor Prison Core Trap](https://mouse.rip/items/meteor-prison-core-weapon) in Fort Rox. Unfortunately, this weapon (and its direct upgrade) is fully locked behind either maps or the Marketplace, which leads to the introduction of a stopgap Law weapon until the next step in the upgrade path: the [Judge Droid Trap](https://mouse.rip/items/judge-droid-weapon).

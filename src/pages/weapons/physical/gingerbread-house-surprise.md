@@ -16,7 +16,7 @@ skipToc: true
  attraction="10%"
  cheeseEffect="uber fresh"
  powerType="Tactical"
- title="Journeyman"
+ title="Journeyman / Journeywoman"
 /%}
 
 ## Acquiring Gingerbread House Surprise

@@ -5,7 +5,7 @@ skipToc: true
 
 {% weapon
  name="S.T.I.N.G. Trap"
- src="/images/weapons/s.t.i.n.g.-trap.png"
+ src="/images/weapons/sting-trap.png"
  description="The Surprise Transport Incarceration Nuisance Grabber trap is baited with costume jewelry, fake gold, and worthless glass reproductions of valuable gems. It uses these cheap but convincing imitations to lure unsuspecting criminals into the incarceration module. Once the mouse is inside, the iron door snaps shut and the trap promptly shuttles the offender off to prison."
 /%}
 
