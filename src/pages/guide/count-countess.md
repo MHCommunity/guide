@@ -1,6 +1,9 @@
 ---
 title: Count / Countess
 image: /images/shields/count-countess.png
+pageTitle: "MouseHunt Count / Countess Guide: Queso Canyon, Gnawnia Rift and Sunken City"
+description: "Count/Countess walkthrough: Queso River pumping, Queso Geyser, the Gnawnia Rift and the Sunken City, with traps and cheese for each area."
+socialImage: /images/locations/queso-river.png
 ---
 
 ## Queso River
@@ -11,12 +14,12 @@ image: /images/shields/count-countess.png
  description="A free-flowing river of Bland Queso with an unknown origin. Being located deep within a canyon has kept it safe and hidden for quite sometime. Pumps established here can pump the Bland Queso straight from the river."
 /%}
 
-Queso Part 1 consist of 3 Areas - Queso River, Prickly Plains and Cantera Quarry. You can earn some SUPERBrie+ from sniping in every area here, check out discord for more info.
+Queso Part 1 consist of 3 Areas - Queso River, [Prickly Plains](https://mouse.rip/locations/prickly-plains) and [Cantera Quarry](https://mouse.rip/locations/cantera-quarry). You can earn some [SUPERBrie+](https://mouse.rip/items/super-brie-cheese) from sniping in every area here, check out discord for more info.
 
 Queso River
 
-- Use S.L.A.C II, Aqua Base and Gouda here.
-- When you hunt here, you will be pumping Bland Queso. The number of Bland Queso you get per catch is dependant on your Pump level (Upgradable with materials from Cantera Quarry).
+- Use [S.L.A.C II](https://mouse.rip/items/slac-ii-sling-weapon), [Aqua Base](https://mouse.rip/items/aqua-base) and [Gouda](https://mouse.rip/items/gouda-cheese) here.
+- When you hunt here, you will be pumping [Bland Queso](https://mouse.rip/items/bland-queso-cheese). The number of Bland Queso you get per catch is dependant on your Pump level (Upgradable with materials from Cantera Quarry).
   - Level 1: 1 Bland Queso per Catch.
   - Level 2: 2 Bland Queso per Catch.
   - Level 3: 5 Bland Queso per Catch.
@@ -27,34 +30,34 @@ Queso River
   - Level 8: 60 Bland Queso per Catch.
   - Level 9: 150 Bland Queso per Catch.
   - Level 10: 200 Bland Queso per Catch.
-- You can buy Queso Pump Charm from the Marketplace to increase the rate of pumping Bland Queso.
+- You can buy [Queso Pump Charm](https://mouse.rip/items/remote-pumping-trinket) from the Marketplace to increase the rate of pumping Bland Queso.
 - You need to use a lot of Bland Queso as materials for the higher tiered cheese.
 
-Pricky Plains
+Prickly Plains
 
-- Use ARCONYM, Aqua Base and Bland Queso here.
+- Use [ACRONYM](https://mouse.rip/items/acronym-weapon), Aqua Base and Bland Queso here.
 - Using different cheese, you will get leaves for the next tiered cheese.
-  - Using Bland Queso - You get Mild Spice Leaf.
-  - Using Mild Queso - You get Medium Spice Leaf.
-  - Using Medium Queso - You get Hot Spice Leaf.
-  - Using Hot Queso - You get Flamin' Spice Leaf.
-  - Using Flamin' Queso - You get Ember Root.
-- It is recommended you use Magic Essence to craft Hot, Flamin' and Wildfire.
+  - Using Bland Queso - You get [Mild Spice Leaf](https://mouse.rip/items/mild-spice-crafting-item).
+  - Using [Mild Queso](https://mouse.rip/items/mild-queso-cheese) - You get [Medium Spice Leaf](https://mouse.rip/items/medium-spice-crafting-item).
+  - Using [Medium Queso](https://mouse.rip/items/medium-queso-cheese) - You get [Hot Spice Leaf](https://mouse.rip/items/hot-spice-crafting-item).
+  - Using [Hot Queso](https://mouse.rip/items/hot-queso-cheese) - You get [Flamin' Spice Leaf](https://mouse.rip/items/flaming-spice-crafting-item).
+  - Using [Flamin' Queso](https://mouse.rip/items/flaming-queso-cheese) - You get [Ember Root](https://mouse.rip/items/ember-root-crafting-item).
+- It is recommended you use [Magic Essence](https://mouse.rip/items/magic-essence-craft-item) to craft Hot, Flamin' and Wildfire.
 - Continue the cycle until you have at least 40 Flamin' Queso, if you run out of Bland Queso, head back to Queso River to pump more.
-- Use Flamin' Queso and a good charm (Super/Extreme Snowball Charm) and collect 15 Ember Roots before moving on to Cantera Quarry.
+- Use Flamin' Queso and a good charm (Super/[Extreme Snowball Charm](https://mouse.rip/items/extreme-snowball-trinket)) and collect 15 Ember Roots before moving on to Cantera Quarry.
 
 Cantera Quarry
 
-- Use Interdimensional Crossbow Trap, Aqua Base, Flamin' Queso and a good charm (Super/Extreme Snowball Charm) here.
+- Use [Interdimensional Crossbow Trap](https://mouse.rip/items/wolfsbane-weapon), Aqua Base, Flamin' Queso and a good charm (Super/Extreme Snowball Charm) here.
 - Collect 12 Ember Roots and 1000 Nachore (Do not upgrade your Pump first).
-- Buy Overgrown Ember Stone Base (OESB) with 15 Ember Roots, 12 Ember Stones, 1,000 Nachore and 7,800,000 gold.
+- Buy [Overgrown Ember Stone Base](https://mouse.rip/items/queso-canyon-base) (OESB) with 15 Ember Roots, 12 Ember Stones, 1,000 Nachore and 7,800,000 gold.
 - Change your base to OESB and finish off the rest of your Flamin' Queso here and upgrade your pump. However, do not upgrade your pump past level 6.
 
-Claim the Adventure Extinguish Inferna, The Engulfed. Then continue the cycle and focus on getting 1,200 Nachore and buy Fully-Functional Queso Geyser Replica Clay Model from the Cartographer.
+Claim the Adventure Extinguish Inferna, The Engulfed. Then continue the cycle and focus on getting 1,200 Nachore and buy [Fully-Functional Queso Geyser Replica Clay Model](https://mouse.rip/items/queso-geyser-map-piece) from the Cartographer.
 
-For now, your goal would be to collect the 3 traps from the Trapsmith - Scarlet Ember Root Trap (SERT), Blazing Ember Spear Trap (BEST) and Ember Prison Core Trap (EPCT). For the first two traps just repeat the steps listed above to farm Ember Roots, Ember Stones and Nachore. To get Unstable Ember Gadget for EPCT, you would need to catch Queen Quesada.
+For now, your goal would be to collect the 3 traps from the Trapsmith - [Scarlet Ember Root Trap](https://mouse.rip/items/queso-canyon-forgotten-weapon) (SERT), [Blazing Ember Spear Trap](https://mouse.rip/items/queso-canyon-draconic-weapon) (BEST) and [Ember Prison Core Trap](https://mouse.rip/items/ember-prison-core-weapon) (EPCT). For the first two traps just repeat the steps listed above to farm Ember Roots, Ember Stones and Nachore. To get [Unstable Ember Gadget](https://mouse.rip/items/unstable-ember-gadget-convertible) for EPCT, you would need to catch [Queen Quesada](https://mouse.rip/mice/queso-river-boss).
 
-Queen Quesada - In order to catch her, you would need Wildfire Queso. You would need 25,000 Bland Queso, 10 Ember Roots and 10 Ember Stones for 3 Wildfire Queso. However, you are highly recommended to add 3 Magic Essences to get 6 Wildfire Queso in total. Use S.L.A.C II, OESB, Wildfire Queso and Extreme/Ultimate Snowball Charms to catch Queen Quesada in Queso River, you would need 15 Unstable Gadget so you might need to craft multiple batches of Wildfire Queso.
+Queen Quesada - In order to catch her, you would need [Wildfire Queso](https://mouse.rip/items/queso-river-boss-cheese). You would need 25,000 Bland Queso, 10 Ember Roots and 10 Ember Stones for 3 Wildfire Queso. However, you are highly recommended to add 3 Magic Essences to get 6 Wildfire Queso in total. Use S.L.A.C II, OESB, Wildfire Queso and Extreme/Ultimate Snowball Charms to catch Queen Quesada in Queso River, you would need 15 Unstable Gadget so you might need to craft multiple batches of Wildfire Queso.
 
 You can head over to Queso Geyser, once you obtained traps advised.
 
@@ -69,7 +72,7 @@ If you complete/leech a RQCGT, you can use it to most of the steps listed in the
 - Common - Rare
 - Gold: 100,000 - 200,000
 - Points: 170,000 - 140,000
-- Ancient Charm: 20 - 40
+- [Ancient Charm](https://mouse.rip/items/ancient-trinket): 20 - 40
 - Medium Spice Leaves: 10 - 0
 - Hot Spice Leaves: 5 - 15
 - Flamin' spice Leaves: 0 - 10
@@ -80,21 +83,21 @@ If you complete/leech a RQCGT, you can use it to most of the steps listed in the
 
 Along with some of the following items
 
-- Baitkeep Charm: 1
-- Dragonbane Charm: 5 - 10
-- Ember Charm: 1
+- [Baitkeep Charm](https://mouse.rip/items/baitkeep-trinket): 1
+- [Dragonbane Charm](https://mouse.rip/items/dragonbane-trinket): 5 - 10
+- [Ember Charm](https://mouse.rip/items/ember-trinket): 1
 - Ember Root: 1 - 5
-- Ember Stone: 1 - 5
+- [Ember Stone](https://mouse.rip/items/ember-stone-crafting-item): 1 - 5
 - Flamin' Spice Leaf: 3
 - Geyser Smolder Stone: 1
 - Magic Essence: 5 - 10
 - Magic Nest Dust: 1
 - Queso Thermal Spring: 1
 - Solidified Amber Queso: 10
-- Super Dragonbane Charm: 3 - 10
+- [Super Dragonbane Charm](https://mouse.rip/items/super-dragonbane-trinket): 3 - 10
 - Thermal Chisel: 1
-- Ultimate Charm: 1
-- Ultimate Power Charm: 3 - 5
+- [Ultimate Charm](https://mouse.rip/items/ultimate-trinket): 1
+- [Ultimate Power Charm](https://mouse.rip/items/ultimate-power-trinket): 3 - 5
 
 ## Queso Geyser
 
@@ -144,7 +147,7 @@ Small Eruption
 - Eruption Stage (10 Hunts) Recommended Cheese - Medium (Preferred) or Mild Queso.
   - Snipe options - Spicekin, Sizzle Pup (Sizzel Mild) and Smoldersnap.
 - Do NOT use a Magic Nest Dust (MND) here.
-- You will collect Congealed Rubber, you need it to start a Medium Eruption.
+- You will collect [Congealed Rubber](https://mouse.rip/items/rubber-crafting-item), you need it to start a Medium Eruption.
 - Repeat the cycle until you have collected 15 Congealed Rubber.
 
 Medium Eruption
@@ -157,7 +160,7 @@ Medium Eruption
 - Eruption Stage (20 Hunts) Recommended Cheese - Hot (Preferred) or Medium Queso.
   - Snipe options - Bearded Elder, Smoldersnap, Ignatia (BE Trio) and Smoldersnap.
 - Do NOT use a Magic Nest Dust (MND) here.
-- You will collect Geyserite, you need it to start a Large Eruption.
+- You will collect [Geyserite](https://mouse.rip/items/geyserite-crafting-item), you need it to start a Large Eruption.
 - Repeat the cycle until you have collected 30 Geyserite.
 
 Large Eruption
@@ -170,7 +173,7 @@ Large Eruption
 - Eruption Stage (40 Hunts) Recommended Cheese - Flamin' (Preferred) or Hot Queso.
   - Snipe options - Cinderstorm and Bruticus, the Blazing (Cinderbrut).
 - If you can afford to, use a Magic Nest Dust (MND) here.
-- You will collect Tungsten, you need it to start a Epic Eruption.
+- You will collect [Tungsten](https://mouse.rip/items/tungsten-crafting-item), you need it to start a Epic Eruption.
 - Repeat the cycle until you have collected 60 Tungsten.
 
 Epic Eruption (Read further down first)
@@ -190,7 +193,7 @@ Traps in Queso Geyser
 
 - Queso Font Trap (QFT) - Recommended to get as it is on par with School of Sharks and useful in Grift as well.
 - Gouging Geyserite - If you have Sphynx Wraft Trap, you can skip this.
-- Smoldering Stone Sentinel - If you have Sandstorm Monstrobot, you can skip this.
+- Smoldering Stone Sentinel - If you have [Sandstorm Monstrobot](https://mouse.rip/items/sandstormbot-weapon), you can skip this.
 
 Head onto Gnawnia Rift, if you have not completed the adventure. If you completed Gnawnia Rift adventure, you could stay in the Queso Region to snipe and earn more SB or head over to Sunken City (Optional for progression).
 
@@ -204,19 +207,19 @@ Head onto Gnawnia Rift, if you have not completed the adventure. If you complete
 
 A rift has torn through the fabric of reality and opened up the way into a weird place made of reddish-purple clouds. You're in for a ride here.
 
-Use Sphynx Wrath, Overgrown Ember Stone Base and Chrome Charms here. Buy Brie String Cheese from the Cheese Shoppe. Continue hunting until you have collected 10 Riftiago Potions. Convert your Brie String Cheese into Riftiage Cheese, the Magical String Cheese option is NOT worth it.
+Use [Sphynx Wrath](https://mouse.rip/items/sphynx-weapon), Overgrown Ember Stone Base and Chrome Charms here. Buy [Brie String Cheese](https://mouse.rip/items/brie-string-cheese) from the Cheese Shoppe. Continue hunting until you have collected 10 Riftiago Potions. Convert your Brie String Cheese into Riftiage Cheese, the [Magical String Cheese](https://mouse.rip/items/magical-string-cheese) option is NOT worth it.
 
-Hunt with Riftiago Cheese until you've collected 15 of Magic Seeds, Riftgrass and Rift Dust. Continue the cycle until you met the requirements.
+Hunt with [Riftiago Cheese](https://mouse.rip/items/riftiago-cheese) until you've collected 15 of Magic Seeds, [Riftgrass](https://mouse.rip/items/riftgrass-crafting-item) and [Rift Dust](https://mouse.rip/items/rift-dust-crafting-item). Continue the cycle until you met the requirements.
 
-Craft 5 batches of Resonator Cheese (4 Piece) with:
+Craft 5 batches of [Resonator Cheese](https://mouse.rip/items/gnawnia-boss-cheese) (4 Piece) with:
 
 - 3 Magic Seeds
 - 3 Riftgrass
 - 3 Rift Dust
-- 1 Rift Curd - Buy from the General Store
-- 1 Ionised Salt - Buy from the General Store
+- 1 [Rift Curd](https://mouse.rip/items/rift-cheese-curd-crafting-item) - Buy from the General Store
+- 1 [Ionised Salt](https://mouse.rip/items/ionized-salt-craft-item) - Buy from the General Store
 
-Now hunt with Resonator Cheese for Goliath Field mouse. Once you've caught it, it will drop a Raw Rift Crystal, use the Rift Crystal to buy Crystal Tower, found in the Trapsmith for 4,900,000 gold. The area gets easier from this point onwards, equip Crystal Tower and hunt out the rest of your Riftiago and Resonator Cheese, if you still have some left.
+Now hunt with Resonator Cheese for [Goliath Field mouse](https://mouse.rip/mice/rift-field). Once you've caught it, it will drop a [Raw Rift Crystal](https://mouse.rip/items/raw-rift-crystal-stat-item), use the Raw Rift Crystal to buy [Crystal Tower](https://mouse.rip/items/crystal-tower-weapon), found in the Trapsmith for 4,900,000 gold. The area gets easier from this point onwards, equip Crystal Tower and hunt out the rest of your Riftiago and Resonator Cheese, if you still have some left.
 
 Claim the adventure Capture the Goliath Field Mouse. Head onto the Queso Region, if you have not completed the adventure. If you completed both Queso's adventure, you could stay in the Queso Region to snipe and earn more SB or head over to Sunken City (Optional for progression).
 
@@ -234,14 +237,14 @@ Sunken City is split into 2 parts, the first is the Docked Stage, the second is 
 
 ### First Stage
 
-When you first start out in the area, you will be at the Docked Stage. Your goal during the Docked Stage is to collect Oxygen from the mice. Continue hunting with your best Hydro Trap (Steam MK III or Queso Fount Trap), OESB. Consider getting Oxygen Burst Charm from the Marketplace, if not you can choose to use any catch rate charm. Collect around 200 Oxygen before taking your first dive.
+When you first start out in the area, you will be at the Docked Stage. Your goal during the Docked Stage is to collect Oxygen from the mice. Continue hunting with your best Hydro Trap (Steam MK III or [Queso Fount Trap](https://mouse.rip/items/geyser-hydro-weapon)), OESB. Consider getting [Oxygen Burst Charm](https://mouse.rip/items/oxygen-burst-trinket) from the Marketplace, if not you can choose to use any catch rate charm. Collect around 200 Oxygen before taking your first dive.
 
-Start diving and hunting as per normal to collect Materials for the Fishy Formage namingly, Barnacle, Mouse Scale and Damaged Coral Fragments. Once your 200 Oxygen runs out, craft all the Fishy Formage and use them to hunt at the Docked Stage to collect even more Oxygen.
+Start diving and hunting as per normal to collect Materials for the Fishy Formage namingly, [Barnacle](https://mouse.rip/items/barnacle-crafting-item), [Mouse Scale](https://mouse.rip/items/mouse-scale-crafting-item) and Damaged Coral Fragments. Once your 200 Oxygen runs out, craft all the Fishy Formage and use them to hunt at the Docked Stage to collect even more Oxygen.
 
 ### Second Stage
 
 Collect 600-1000 Oxygen before diving again. You can choose to buy Smart Water Jet Charms from the Marketplace to speed up your progress but do take note it is very expensive. During your dives, you might encounter Treasury Zones (Dark Yellow Dot), consider using (Golden) Anchor Charms in Sand Dollar Sea Bar, Pearl Patch and Sunken Treasure.
 
-Once you crossed 10,000 metres, look out for the Monster Trench (MT) and the Lair of the Ancients (Lota). Use Empowered Anchor Charm in MT and it is recommended you get Ultimate Anchor Charm in Lota. Claim the adventure Explore the Sunken City when you caught your first Tritus Mouse.
+Once you crossed 10,000 metres, look out for the Monster Trench (MT) and the Lair of the Ancients (Lota). Use [Empowered Anchor Charm](https://mouse.rip/items/anchor-trinket) in MT and it is recommended you get [Ultimate Anchor Charm](https://mouse.rip/items/ultimate-anchoring-trinket) in Lota. Claim the adventure Explore the Sunken City when you caught your first [Tritus Mouse](https://mouse.rip/mice/tritus).
 
-You can continue your dive, looking for more Sunken Treasure to get more Sand Dollars for your Rune Shark and School of Shark afterwards but you could wait for events to get them easier (Great Winter Hunt and Spring Egg Hunt). It is recommended that you skip Tidal Base as a purchase.
+You can continue your dive, looking for more Sunken Treasure to get more Sand Dollars for your [Rune Shark](https://mouse.rip/items/rune-shark-weapon) and School of Shark afterwards but you could wait for events to get them easier (Great Winter Hunt and Spring Egg Hunt). It is recommended that you skip [Tidal Base](https://mouse.rip/items/tidal-base) as a purchase.

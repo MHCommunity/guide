@@ -1,6 +1,9 @@
 ---
 title: Novice
 image: /images/shields/novice.png
+pageTitle: "MouseHunt Novice Guide: Getting Started in the Meadow"
+description: "Starting MouseHunt? What to do as a Novice in the Meadow: the tutorial, your first trap choice, free charms and base, and when to move on to the Town of Gnawnia."
+socialImage: /images/locations/meadow.png
 ---
 
 ## Meadow
@@ -13,13 +16,13 @@ image: /images/shields/novice.png
 
 Congratulations MouseHunter! You're on the start of a wonderful adventure.
 
-You start the game as a Novice with 1,000 [gold](/gold-farming) and 3 Cheddar Cheese, which will be plenty to make it through the tutorial.
+You start the game as a Novice with 1,000 gold and 3 [Cheddar Cheese](https://mouse.rip/items/cheddar-cheese), which will be plenty to make it through the tutorial.
 
 {% callout %}
-If you are given a choice between Mouse Hot Tub and High Tension Spring, choose Mouse Hot Tub. Otherwise, you will be given High Tension Spring.
+If you are given a choice between [Mouse Hot Tub](https://mouse.rip/items/hot-tub-weapon) and [High Tension Spring](https://mouse.rip/items/high-tension-spring-weapon), choose Mouse Hot Tub. Otherwise, you will be given High Tension Spring.
 {% /callout %}
 
-- Follow [Larry](/larry)’s instructions.
+- Follow Larry’s instructions.
 - Click the Hunter’s Horn when available.
 - Use Cheddar Cheese throughout.
 
@@ -32,6 +35,6 @@ It is not required to like the [MouseHunt Facebook page](https://www.facebook.co
 
 ## What to do next
 
-Do _not_ open the Gouda Lovers Charm Pack yet.
+Do _not_ open the [Gouda Lovers Charm Pack](https://mouse.rip/items/gouda-lovers-charm-pack-convertible) yet.
 
-Travel to the Town of Gnawnia once you rank up to Recruit.
+Travel to the [Town of Gnawnia](https://mouse.rip/locations/town-of-gnawnia) once you rank up to Recruit.

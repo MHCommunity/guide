@@ -1,6 +1,9 @@
 ---
 title: Recruit
 image: /images/shields/recruit.png
+pageTitle: "MouseHunt Recruit Guide: Town of Gnawnia Bounties"
+description: "How to clear the Town of Gnawnia bounties as a Recruit: which cheese catches each bounty mouse, claiming rewards, and when to travel to the Windmill."
+socialImage: /images/locations/town-of-gnawnia.png
 ---
 
 ## Town of Gnawnia
@@ -17,12 +20,12 @@ Buy the following cheese in Cheese Shoppe to catch all mice with bounties on the
 
 Remember to click **Claim Reward** to receive the bounty. You will not progress through the adventure if you did not claim the bounty's reward.
 
-- Catch Cowardly Mouse with Marble Cheese
-- Catch Dwarf Mouse with Swiss Cheese
-- Catch Longtail Mouse with Swiss Cheese
-- Catch Pugilist Mouse with Brie Cheese
-- Catch Flying Mouse with Brie Cheese
-- Catch Speedy Mouse with Brie Cheese
+- Catch [Cowardly Mouse](https://mouse.rip/mice/cowardly) with [Marble Cheese](https://mouse.rip/items/marble-cheese)
+- Catch [Dwarf Mouse](https://mouse.rip/mice/dwarf) with [Swiss Cheese](https://mouse.rip/items/swiss-cheese)
+- Catch [Longtail Mouse](https://mouse.rip/mice/longtail-mouse) with Swiss Cheese
+- Catch [Pugilist Mouse](https://mouse.rip/mice/pugilist) with [Brie Cheese](https://mouse.rip/items/brie-cheese)
+- Catch [Flying Mouse](https://mouse.rip/mice/flying-mouse) with Brie Cheese
+- Catch [Speedy Mouse](https://mouse.rip/mice/fast) with Brie Cheese
 
 {% callout %}
 You can sell excess cheese, even cheese you've previously purchased, to the Cheese Shoppe without losing gold.
@@ -34,4 +37,4 @@ Continue hunting in the Town of Gnawnia with Swiss Cheese.
 
 ## What to do next
 
-Travel to Windmill once you rank up to Apprentice.
+Travel to [Windmill](https://mouse.rip/locations/windmill) once you rank up to Apprentice.

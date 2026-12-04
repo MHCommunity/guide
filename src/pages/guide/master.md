@@ -1,6 +1,9 @@
 ---
 title: Master
 image: /images/shields/master.png
+pageTitle: "MouseHunt Master Guide: Laboratory, Mousoleum and Great Gnarled Tree"
+description: "What to do at Master rank: Radioactive Blue Cheese in the Laboratory, gold farming in the Mousoleum, Calm Clearing, and the Mutated Venus Mouse Trap."
+socialImage: /images/locations/laboratory.png
 ---
 
 ## Laboratory
@@ -11,15 +14,15 @@ image: /images/shields/master.png
  description="The original purpose of the Laboratory was to research the minor mouse problem Gnawnia was having. A few less than ethical experiments soon gave rise to new breeds of mice altogether. Now overrun with the very mice it spawned, few hunters dare to step foot on its grounds."
 /%}
 
-Use the best weapon you have (which can be NVMRC Forcefield Trap or Shrink Ray Trap) and Dehydration Base.
+Use the best weapon you have (which can be [NVMRC Forcefield Trap](https://mouse.rip/items/nvmrc-forcefield-trap-weapon) or [Shrink Ray Trap](https://mouse.rip/items/shrink-ray-weapon)) and [Dehydration Base](https://mouse.rip/items/dehydration-base).
 
-The conventional, sluggish way to begin the area is to use Brie Cheese to loot Radioactive Blue Potions. Radioactive Blue Potions convert Brie Cheese to Radioactive Blue Cheese. Like many other potions, the efficiency increases with rank, so only brew as many as you need. The SUPERbrie+ conversion is **not** worth its cost.
+The conventional, sluggish way to begin the area is to use [Brie Cheese](https://mouse.rip/items/brie-cheese) to loot Radioactive Blue Potions. Radioactive Blue Potions convert Brie Cheese to [Radioactive Blue Cheese](https://mouse.rip/items/radioactive-blue-cheese). Like many other potions, the efficiency increases with rank, so only brew as many as you need. The [SUPERbrie+](https://mouse.rip/items/super-brie-cheese) conversion is **not** worth its cost.
 
 A faster way to obtain Radioactive Blue Cheese is to buy directly from the Marketplace. At Master, it is worth buying Radioactive Blue Cheese rather than farming Radioactive Blue Potions if Radioactive Blue Cheese is lower than 800 gold each.
 
-Use Radioactive Blue Cheese to catch a Monster Mouse. It is not a guaranteed attraction.
+Use Radioactive Blue Cheese to catch a [Monster Mouse](https://mouse.rip/mice/monster). It is not a guaranteed attraction.
 
-Monster Mouse drops Tattered Mousoleum Map Piece, which unlocks Mousoleum. It may also drop Greater Radioactive Blue Potion, which converts Brie Cheese at a better rate than regular ones. If it doesn’t, you can hunt with Brie Cheese to get the first part of the adventure done.
+Monster Mouse drops [Tattered Mousoleum Map Piece](https://mouse.rip/items/tattered-mousoleum-map-piece), which unlocks Mousoleum. It may also drop [Greater Radioactive Blue Potion](https://mouse.rip/items/greater-radioactive-blue-cheese-potion), which converts Brie Cheese at a better rate than regular ones. If it doesn’t, you can hunt with Brie Cheese to get the first part of the adventure done.
 
 Equipping Scientist’s Charms increases the quantity of Radioactive Blue Potions per hunt, but it’s not worth the price in the Marketplace or the cost to craft them.
 
@@ -33,9 +36,9 @@ Travel to Mousoleum when you have at least 80 Radioactive Blue Cheese.
  description="The scientists of the nearby Laboratory would often come to the Mousoleum to harvest 'spare parts' for their various creations. This grim hunting location is now haunted by spirits of slain mice. The mice of this location seem almost unable to resist radioactive cheese."
 /%}
 
-You need a Shadow power-type weapon to catch the mice in Mousoleum easily. Buy Bottomless Grave from Laboratory Trapsmith if you have the gold. Otherwise, buy Sinister Portal.
+You need a Shadow power-type weapon to catch the mice in Mousoleum easily. Buy [Bottomless Grave](https://mouse.rip/items/bottomless-grave-weapon) from Laboratory Trapsmith if you have the gold. Otherwise, buy [Sinister Portal](https://mouse.rip/items/sinister-portal-weapon).
 
-Creepy Coffin Trap is a good premium item and will replace Bottomless Grave and Sinister Portal, but it is not necessary.
+[Creepy Coffin Trap](https://mouse.rip/items/creepy-coffin-weapon) is a good premium item and will replace Bottomless Grave and Sinister Portal, but it is not necessary.
 
 Use Bottomless Grave or Sinister Portal, Dehydration Base, and Radioactive Blue Cheese to collect Cemetery Slats.
 
@@ -49,11 +52,11 @@ Use 30 Cemetery Slats to build a barricade with maximum health of 30 HP. Extra C
 
 While the barricade is up, use Bottomless Grave, Dehydration Base and Radioactive Blue Cheese to collect Crimson Curds.
 
-Once you have obtained 6 Crimson Curds, craft Crimson Cheese with the 3-piece recipe. The 6-piece recipe is not worth the cost.
+Once you have obtained 6 Crimson Curds, craft [Crimson Cheese](https://mouse.rip/items/crimson-cheese) with the 3-piece recipe. The 6-piece recipe is not worth the cost.
 
-Switch to Crimson Cheese to attract Mousevina von Vermin. It is not a guaranteed attraction.
+Switch to Crimson Cheese to attract [Mousevina von Vermin](https://mouse.rip/mice/hween-2011-boss). It is not a guaranteed attraction.
 
-Loot at least 6 Living Shard from Mousevina von Vermin.
+Loot at least 6 [Living Shard](https://mouse.rip/items/living-shard-crafting-item) from Mousevina von Vermin.
 
 If you use up all Crimson Cheese without catching Mousevina von Vermin, switch back to Radioactive Blue Cheese to collect more Cemetery Slats and Crimson Curds.
 
@@ -76,11 +79,11 @@ Travel to Calm Clearing once you have at least 300,000 gold.
 
 Use the best trap you have (which can be NVMRC Forcefield Trap or Shrink Ray Trap), Dehydration Base and Brie Cheese.
 
-If you have one or more Cherry Potions in your inventory, you can use it to convert Brie Cheese to Cherry Cheese and then equip that. The SUPERbrie+ conversion is not worth its cost.
+If you have one or more Cherry Potions in your inventory, you can use it to convert Brie Cheese to [Cherry Cheese](https://mouse.rip/items/cherry-cheese) and then equip that. The SUPERbrie+ conversion is not worth its cost.
 
-Cherry Cheese is required to attract the optional Cherry Mouse.
+Cherry Cheese is required to attract the optional [Cherry Mouse](https://mouse.rip/mice/cherry).
 
-Catch a Cyclops Mouse that drops Great Gnarled Tree Map Piece.
+Catch a [Cyclops Mouse](https://mouse.rip/mice/cyclops) that drops [Great Gnarled Tree Map Piece](https://mouse.rip/items/gnarled-tree-map-piece).
 
 Claim the adventure **Survey the Calm Clearing.**
 
@@ -96,19 +99,19 @@ Travel to Great Gnarled Tree next.
 
 A Tactical weapon is needed to catch the mice in Great Gnarled Tree easily.
 
-Buy Venus Mouse Trap from Great Gnarled Tree Trapsmith, but don’t equip it yet.
+Buy [Venus Mouse Trap](https://mouse.rip/items/venus-mouse-trap-weapon) from Great Gnarled Tree Trapsmith, but don’t equip it yet.
 
-You will need 20 Radioactive Sludge. You get 1 Radioactive Sludge when 1 Radioactive Blue Cheese stales.
+You will need 20 [Radioactive Sludge](https://mouse.rip/items/radioactive-sludge-craft-item). You get 1 Radioactive Sludge when 1 Radioactive Blue Cheese stales.
 
 If you need more Radioactive Sludge, you have three options.
 
 - Hunt in Laboratory with Brie Cheese to loot Radioactive Sludge from Sludge Scientist Mice. This is slower for getting Radioactive Sludge, but you can also loot Radioactive Blue Potions at the same time.
-- Buy 1 Tarnished Charm from Marketplace. Hunt anywhere other than Laboratory and Mousoleum with your stalest set-up, Tarnished Charm, and Radioactive Blue Cheese. You only need 1 Tarnished Charm since it is not consumed upon Fail to Attract. This is noticeably faster.
+- Buy 1 [Tarnished Charm](https://mouse.rip/items/tarnished-trinket) from Marketplace. Hunt anywhere other than Laboratory and Mousoleum with your stalest set-up, Tarnished Charm, and Radioactive Blue Cheese. You only need 1 Tarnished Charm since it is not consumed upon Fail to Attract. This is noticeably faster.
 - You can receive Radioactive Sludge as Gifts from friends. Some hunters prefer receiving Gifts of the Day, which are often of higher value than Radioactive Sludge, so you may need to ask for it specifically.
 
-Once you have at least 20 Radioactive Sludge, craft Mutated Venus Mouse Trap with 1 Venus Mouse Trap Husk and 20 Radioactive Sludge.
+Once you have at least 20 Radioactive Sludge, craft [Mutated Venus Mouse Trap](https://mouse.rip/items/mutated-venus-mouse-trap-weapon) with 1 [Venus Mouse Trap Husk](https://mouse.rip/items/venus-mouse-trap-husk-craft-item) and 20 Radioactive Sludge.
 
-Now use Mutated Venus Mouse Trap, Dehydration Base and Brie Cheese to catch Fairy Mouse until you loot Map of the Lagoon.
+Now use Mutated Venus Mouse Trap, Dehydration Base and Brie Cheese to catch [Fairy Mouse](https://mouse.rip/mice/fairy) until you loot [Map of the Lagoon](https://mouse.rip/items/lagoon-map-piece).
 
 Claim the adventure **Climb Up the Great Gnarled Tree** once you get Map of the Lagoon.
 
@@ -116,4 +119,4 @@ Claim the adventure **Climb Up the Great Gnarled Tree** once you get Map of the 
 
 Return to Mousoleum and Laboratory to farm more gold until you rank up to Grandmaster.
 
-Checkout where to travel once you rank up to Grandmaster.
+Check out [where to travel once you rank up to Grandmaster](/guide/grandmaster).
