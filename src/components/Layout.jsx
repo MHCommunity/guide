@@ -10,44 +10,7 @@ import Link from 'next/link';
 import { useRouter } from 'next/router';
 import { useCallback, useEffect, useState } from 'react';
 
-const navigation = [
-  {
-    title: 'Hunter Rank',
-    links: [
-      { title: 'Novice', href: '/guide/novice', image: '/images/shields/novice.png' },
-      { title: 'Recruit', href: '/guide/recruit', image: '/images/shields/recruit.png' },
-      { title: 'Apprentice', href: '/guide/apprentice', image: '/images/shields/apprentice.png' },
-      { title: 'Initiate', href: '/guide/initiate', image: '/images/shields/initiate.png' },
-      {
-        title: 'Journeyperson',
-        href: '/guide/journeyman-journeywoman',
-        image: '/images/shields/journeyman-journeywoman.png',
-      },
-      { title: 'Master', href: '/guide/master', image: '/images/shields/master.png' },
-      { title: 'Grandmaster', href: '/guide/grandmaster', image: '/images/shields/grandmaster.png' },
-      { title: 'Legendary', href: '/guide/legendary', image: '/images/shields/legendary.png' },
-      { title: 'Hero', href: '/guide/hero', image: '/images/shields/hero.png' },
-      { title: 'Knight', href: '/guide/knight', image: '/images/shields/knight.png' },
-      { title: 'Lord / Lady', href: '/guide/lord-lady', image: '/images/shields/lord-lady.png' },
-      { title: 'Baron / Baronness', href: '/guide/baron-baroness', image: '/images/shields/baron-baroness.png' },
-      { title: 'Count / Countess', href: '/guide/count-countess', image: '/images/shields/count-countess.png' },
-    ],
-  },
-  // {
-  //   title: 'Weapons',
-  //   links: [
-  //     { title: 'Arcane', href: '/weapons/arcane', image: '/images/power-types/arcane.png' },
-  //     { title: 'Draconic', href: '/weapons/draconic', image: '/images/power-types/draconic.png' },
-  //     { title: 'Forgotten', href: '/weapons/forgotten', image: '/images/power-types/forgotten.png' },
-  //     { title: 'Hydro', href: '/weapons/hydro', image: '/images/power-types/hydro.png' },
-  //     { title: 'Law', href: '/weapons/law', image: '/images/power-types/law.png' },
-  //     { title: 'Physical', href: '/weapons/physical', image: '/images/power-types/physical.png' },
-  //     { title: 'Rift', href: '/weapons/rift', image: '/images/power-types/rift.png' },
-  //     { title: 'Shadow', href: '/weapons/shadow', image: '/images/power-types/shadow.png' },
-  //     { title: 'Tactical', href: '/weapons/tactical', image: '/images/power-types/tactical.png' },
-  //   ],
-  // },
-];
+import { navigation } from '@/lib/navigation';
 
 function Header({ navigation }) {
   let [isScrolled, setIsScrolled] = useState(false);
@@ -93,6 +56,39 @@ function Header({ navigation }) {
         </Link>
       </div>
     </header>
+  );
+}
+
+const footerLinks = [
+  { title: 'Mice', href: 'https://mouse.rip/mice' },
+  { title: 'Items', href: 'https://mouse.rip/items' },
+  { title: 'Minlucks', href: 'https://mouse.rip/minlucks' },
+  { title: 'Hunter titles', href: 'https://mouse.rip/titles' },
+  { title: 'More guides', href: 'https://mouse.rip/guides' },
+  { title: 'Tools', href: 'https://mouse.rip/tools' },
+];
+
+function Footer() {
+  return (
+    <footer className="border-t border-slate-200 dark:border-slate-800">
+      <div className="mx-auto flex max-w-8xl flex-col gap-4 px-4 py-8 text-sm text-slate-500 dark:text-slate-400 sm:px-6 lg:flex-row lg:items-center lg:justify-between lg:px-8 xl:px-12">
+        <nav aria-label="mouse.rip">
+          <ul role="list" className="flex flex-wrap gap-x-6 gap-y-2">
+            <li className="font-semibold text-slate-700 dark:text-slate-300">
+              <a href="https://mouse.rip">mouse.rip</a>
+            </li>
+            {footerLinks.map((link) => (
+              <li key={link.href}>
+                <a href={link.href} className="hover:text-sky-700 hover:underline dark:hover:text-sky-400">
+                  {link.title}
+                </a>
+              </li>
+            ))}
+          </ul>
+        </nav>
+        <p>MouseHunt images are the property of HitGrab Inc.</p>
+      </div>
+    </footer>
   );
 }
 
@@ -277,6 +273,7 @@ export function Layout({ children, title, tableOfContents }) {
           </div>
         )}
       </div>
+      <Footer />
     </>
   );
 }
