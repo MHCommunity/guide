@@ -1,14 +1,14 @@
 version: 2
 updates:
-  - package-ecosystem: "npm" # See documentation for possible values
-    directory: "/" # Location of package manifests
+  - package-ecosystem: 'npm' # See documentation for possible values
+    directory: '/' # Location of package manifests
     schedule:
-      interval: "weekly"
+      interval: 'weekly'
     reviewers:
-      - "bradp"
+      - 'bradp'
     versioning-strategy: increase
     groups:
       dev-dependencies:
         applies-to: version-updates
         patterns:
-          - "*"
+          - '*'

@@ -1,4 +1,4 @@
-import clsx from 'clsx'
+import clsx from 'clsx';
 
 export function Prose({ as: Component = 'div', className, ...props }) {
   return (
@@ -19,9 +19,9 @@ export function Prose({ as: Component = 'div', className, ...props }) {
         // <hr>.
         'dark:prose-hr:border-slate-800',
         // Blockquotes.
-        'prose-blockquote:text-slate-400 dark:prose-blockquote:text-slate-300'
+        'prose-blockquote:text-slate-400 dark:prose-blockquote:text-slate-300',
       )}
       {...props}
     />
-  )
+  );
 }

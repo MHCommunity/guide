@@ -1,4 +1,4 @@
-import { DarkMode, Gradient, LightMode } from '@/components/Icon'
+import { DarkMode, Gradient, LightMode } from '@/components/Icon';
 
 export function ThemingIcon({ id, color }) {
   return (
@@ -17,7 +17,11 @@ export function ThemingIcon({ id, color }) {
           strokeLinecap="round"
           strokeLinejoin="round"
         />
-        <path d="M3 3h10v22a4 4 0 0 1-4 4H7a4 4 0 0 1-4-4V3Z" className="fill-[var(--icon-background)]" fillOpacity={0.5} />
+        <path
+          d="M3 3h10v22a4 4 0 0 1-4 4H7a4 4 0 0 1-4-4V3Z"
+          className="fill-[var(--icon-background)]"
+          fillOpacity={0.5}
+        />
         <path
           d="M3 9v16a4 4 0 0 0 4 4h2a4 4 0 0 0 4-4V9M3 9V3h10v6M3 9h10M3 15h10M3 21h10"
           className="stroke-[color:var(--icon-foreground)]"
@@ -43,5 +47,5 @@ export function ThemingIcon({ id, color }) {
         />
       </DarkMode>
     </>
-  )
+  );
 }

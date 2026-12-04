@@ -1,4 +1,4 @@
-import { DarkMode, Gradient, LightMode } from '@/components/Icon'
+import { DarkMode, Gradient, LightMode } from '@/components/Icon';
 
 export function InstallationIcon({ id, color }) {
   return (
@@ -19,8 +19,15 @@ export function InstallationIcon({ id, color }) {
         />
       </LightMode>
       <DarkMode>
-        <path d="m4 4 10.286 24 2.285-11.429L28 14.286 4 4Z" fill={`url(#${id}-gradient-dark)`} stroke={`url(#${id}-gradient-dark)`} strokeWidth={2} strokeLinecap="round" strokeLinejoin="round" />
+        <path
+          d="m4 4 10.286 24 2.285-11.429L28 14.286 4 4Z"
+          fill={`url(#${id}-gradient-dark)`}
+          stroke={`url(#${id}-gradient-dark)`}
+          strokeWidth={2}
+          strokeLinecap="round"
+          strokeLinejoin="round"
+        />
       </DarkMode>
     </>
-  )
+  );
 }

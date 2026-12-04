@@ -1,8 +1,8 @@
-import { Callout } from '@/components/Callout'
-import { ComingSoon } from '@/components/ComingSoon'
-import { QuickLink, QuickLinks } from '@/components/QuickLinks'
-import { WeaponStats } from '@/components/WeaponStats'
-import Image from 'next/image'
+import { Callout } from '@/components/Callout';
+import { ComingSoon } from '@/components/ComingSoon';
+import { QuickLink, QuickLinks } from '@/components/QuickLinks';
+import { WeaponStats } from '@/components/WeaponStats';
+import Image from 'next/image';
 
 const tags = {
   callout: {
@@ -62,7 +62,7 @@ const tags = {
       <div className="flex flex-col items-center">
         <div className="text-slate-500">{description}</div>
         {/* eslint-disable-next-line @next/next/no-img-element */}
-        <img src={src} alt={name} width={250} height={250} className="shadow-md rounded-md ml-10" />
+        <img src={src} alt={name} width={250} height={250} className="ml-10 rounded-md shadow-md" />
       </div>
     ),
   },
@@ -80,7 +80,15 @@ const tags = {
     render: ({ powerType, power, powerBonus, luck, attraction = false, cheese = false, title = false }) => (
       <div>
         <h2>Stats</h2>
-        <WeaponStats powerType={powerType} power={power} powerBonus={powerBonus} luck={luck} attraction={attraction} cheese={cheese} title={title} />
+        <WeaponStats
+          powerType={powerType}
+          power={power}
+          powerBonus={powerBonus}
+          luck={luck}
+          attraction={attraction}
+          cheese={cheese}
+          title={title}
+        />
       </div>
     ),
   },
@@ -98,6 +106,6 @@ const tags = {
       thumbnail: { type: String },
     },
   },
-}
+};
 
-export default tags
+export default tags;
