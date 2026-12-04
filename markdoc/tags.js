@@ -2,6 +2,7 @@ import { Callout } from '@/components/Callout';
 import { ComingSoon } from '@/components/ComingSoon';
 import { QuickLink, QuickLinks } from '@/components/QuickLinks';
 import { WeaponStats } from '@/components/WeaponStats';
+import { mouseRipLocationUrl } from '@/lib/mouse-rip.mjs';
 import Image from 'next/image';
 
 const tags = {
@@ -31,7 +32,7 @@ const tags = {
     },
     render: ({ src, alt = '', caption, classes = '' }) => (
       <figure>
-        {/* eslint-disable-next-line @next/next/no-img-element */}
+        {/* oxlint-disable-next-line nextjs/no-img-element */}
         <img src={src} alt={alt} className={classes} />
         <figcaption>{caption}</figcaption>
       </figure>
@@ -43,11 +44,18 @@ const tags = {
       name: { type: String },
       src: { type: String },
       description: { type: String },
+      // mouse.rip slug, only needed when it can't be derived from the name.
+      slug: { type: String },
     },
-    render: ({ name, src, description = '' }) => (
+    render: ({ name, src, description = '', slug }) => (
       <div>
-        <Image src={src} alt={name} width={750} height={275} className="rounded-lg shadow" />
+        <Image src={src} alt={`${name}, a MouseHunt location`} width={750} height={275} className="rounded-lg shadow" />
         <blockquote>{description}</blockquote>
+        <p className="text-center text-sm">
+          <a href={mouseRipLocationUrl(name, slug)}>
+            See {name} mice, cheese, and loot on mouse.rip <span aria-hidden="true">&rarr;</span>
+          </a>
+        </p>
       </div>
     ),
   },
@@ -61,7 +69,7 @@ const tags = {
     render: ({ name, src, description = '' }) => (
       <div className="flex flex-col items-center">
         <div className="text-slate-500">{description}</div>
-        {/* eslint-disable-next-line @next/next/no-img-element */}
+        {/* oxlint-disable-next-line nextjs/no-img-element */}
         <img src={src} alt={name} width={250} height={250} className="ml-10 rounded-md shadow-md" />
       </div>
     ),

@@ -14,6 +14,7 @@
     "lint": "oxlint --deny-warnings .",
     "lint:fix": "oxlint --fix .",
     "lint:md": "markdownlint-cli2",
+    "links": "node scripts/link-mouse-rip.mjs",
     "seo": "node scripts/generate-seo-files.mjs"
   },
   "browserslist": "defaults, not ie <= 11",
